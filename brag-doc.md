@@ -2,6 +2,7 @@
 > _**Note**: in reverse-chronological order_
 
 ### 2026
+- Leveraged Ai+driven flows to prep, bootstrap repos, and design interview cases for hiring this week. Was able to learn after every interview and iterate on the process. 2 people being signed soon!
 - Went from idea to production within 2.5 days with 2 front-end and 2 back-end services - a first at Sinch. Initial usage is promising with an upward trend. We got eyes from the group leadership team and their "100% support".
 - On first week of piloting AI-powered CI code review, 36% of MRs were auto-approved before merge and deploy.
 - Was defended and protected by the VP of Product to stay on my current product, when another VP wanted to move me back to my original team. To be recognized like that is a career highlight.
